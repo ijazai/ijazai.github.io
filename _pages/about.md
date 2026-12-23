@@ -42,6 +42,19 @@ redirect_from:
         <div style="margin-bottom: 6px;">
             <span style="background-color: #A6003A; color: white; font-weight: bold; font-size: 8.5pt; padding: 2px 8px; border-radius: 3px; letter-spacing: 0.5px;">JUST ACCEPTED</span>
         </div>
+		<span style="font-size: 11pt; color:black">
+            <strong>I. Ahmad</strong>, J. Kim, and S. Shin, "Dual-Layer Encryption Framework for Secure Cloud Archiving and Resource-Aware Edge Triage in Internet of Medical Things", in 
+            <span style="font-size: 11pt; color:#A6003A; font-weight: bold;">(Elsevier) Journal of Network and Computer Applications.</span>
+			<!-- External Link Icon -->
+            <a href="https://doi.org/10.1016/j.jnca.2026.104658" target="_blank" rel="noopener noreferrer" style="text-decoration: none; display: inline-block; vertical-align: middle; margin-left: 4px;" title="Open in IEEE Xplore">
+                <svg xmlns="http://w3.org" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#A6003A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: block;">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+            </a>
+        </span>
+		
         <span style="font-size: 11pt; color:black">
             <strong>I. Ahmad</strong>, J. Kim, and S. Shin, "USD2C: UAV-Assisted Secure Data Collection and Computation Framework for Internet of Multimedia Things (IoMT) Applications", in 
             <span style="font-size: 11pt; color:#A6003A; font-weight: bold;">IEEE Internet of Things Journal.</span>
@@ -87,6 +100,7 @@ redirect_from:
         </span>
     </li>
 	
+	<!--
 	<li style="margin-bottom: 12px;">
         <span style="font-size: 11pt; color:black">
             <strong>I. Ahmad</strong>, J. Kim, and S. Shin, "Privacy-Preserving Archiving and Analysis Scheme for IoMT Applications using 2D Chaos", in 
@@ -94,6 +108,7 @@ redirect_from:
 			<span style="color: #666666; font-size: 10pt; margin-left: 5px;">(Revision submitted)</span>
         </span>
     </li>
+	-->
     
     
     <li style="margin-bottom: 12px;">
@@ -119,6 +134,18 @@ redirect_from:
 <h4 style="color: #333333; font-size: 12pt; border-bottom: 1px solid #eee; padding-bottom: 4px; margin-top: 25px;">Published Articles</h4>
 <ul align="justify" style="list-style-type:none; padding-left:0;">
 
+	<li style="margin-bottom: 12px;">
+		<span style="font-size: 11pt; color:black">
+			<strong>I. Ahmad</strong>, J. Kim, and S. Shin, "Dual-Layer Encryption Framework for Secure Cloud Archiving and Resource-Aware Edge Triage in Internet of Medical Things", in <span style="font-size: 11pt; color:#A6003A">(Elsevier) Journal of Network and Computer Applications, 2026.</span>
+		</span>
+	</li>
+	
+	<li style="margin-bottom: 12px;">
+		<span style="font-size: 11pt; color:black">
+			<strong>I. Ahmad</strong>, J. Kim, and S. Shin, "USD2C: UAV-Assisted Secure Data Collection and Computation Framework for Internet of Multimedia Things (IoMT) Applications", in <span style="font-size: 11pt; color:#A6003A">IEEE Internet of Things Journal, 2026.</span>
+		</span>
+	</li>
+	
 	<li style="margin-bottom: 12px;">
         <span style="font-size: 11pt; color:black">
             M.S. Uzzal, <strong>I. Ahmad</strong>, and S. Shin, "Deployment-Oriented Unified Evaluation Framework for Secure Content-based Image Retrieval", in 
