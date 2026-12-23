@@ -25,7 +25,7 @@ author_profile: true
 	
 	<li><span style="font-size: 11pt; color:black"><strong>I. Ahmad</strong>, J. Kim, and S. Shin, "Dual-Layer Encryption Framework for Secure Cloud Archiving and Resource-Aware Edge Triage in Internet of Medical Things", in <span style="font-size: 11pt; color:#A6003A">(Elsevier) Journal of Network and Computer Applications, 2026.</span></span></li>
 	
-	<li><span style="font-size: 11pt; color:black">M.S. Uzzal, <strong>I. Ahmad</strong>, and S. Shin, "Deployment-Oriented Unified Evaluation Framework for Secure Content-based Image Retrieval", in <span style="font-size: 11pt; color:#A6003A">IEEE Access. (Under review) </span></span></li>
+	<li><span style="font-size: 11pt; color:black">M.S. Uzzal, <strong>I. Ahmad</strong>, and S. Shin, "Deployment-Oriented Unified Evaluation Framework for Secure Content-based Image Retrieval", in <span style="font-size: 11pt; color:#A6003A">MDPI Electronics 2026. </span></span></li>
 	
 	<li><span style="font-size: 11pt; color:black"><strong>I. Ahmad</strong>, J. Kim, and S. Shin, "USD2C: UAV-Assisted Secure Data Collection and Computation
 	Framework for Internet of Multimedia Things (IoMT) Applications", in <span style="font-size: 11pt; color:#A6003A">IEEE Internet of Things Journal, 2026. </span></span></li>
