@@ -245,8 +245,8 @@ div.container {
 			
 			<li><span style="font-size: 11pt; color:black"><strong>I. Ahmad</strong>, J. Kim, and S. Shin, "Secure MedViT: A Robust Privacy-Preserving Framework for Medical Image Analysis via Perceptual Encryption and Vision Transformers", in IEEE Transactions on Dependable and Secure Computing. (Under review)</span></li>
 			
-			<li><span style="font-size: 11pt; color:black"><strong>I. Ahmad</strong>, J. Kim, and S. Shin, "Privacy-Preserving Archiving and Analysis Scheme
-			for IoMT Applications using 2D Chaos", in IEEE Transactions on Mobile Computing. (Revision Submitted)</span></li>
+			<!--<li><span style="font-size: 11pt; color:black"><strong>I. Ahmad</strong>, J. Kim, and S. Shin, "Privacy-Preserving Archiving and Analysis Scheme
+			for IoMT Applications using 2D Chaos", in IEEE Transactions on Mobile Computing. (Revision Submitted)</span></li>-->
 						
 			<li><span style="font-size: 11pt; color:black">M.S. Uzzal, <strong>I. Ahmad</strong>, and S. Shin, "Deployment-Oriented Unified Evaluation Framework for Secure Content-based Image Retrieval", in IEEE Access. (Under review) </span></li>
 			
